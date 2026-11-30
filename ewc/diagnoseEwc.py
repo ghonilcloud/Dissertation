@@ -113,7 +113,7 @@ def main() -> None:
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--ewc-lambda", type=float, default=100.0)
     parser.add_argument(
-        "--output", default="results/ewc_diagnostics_per_example.json"
+        "--output", default="raw_results/ewc_diagnostics_per_example.json"
     )
     args = parser.parse_args()
 

@@ -103,8 +103,8 @@ def _train_task(
 def run_sweep(
     *,
     data_dir: str | Path = "data",
-    output_path: str | Path = "results/ewc_lambda_sweep.json",
-    checkpoint_dir: str | Path = "results/ewc_checkpoints",
+    output_path: str | Path = "raw_results/ewc_lambda_sweep.json",
+    checkpoint_dir: str | Path = "raw_results/ewc_checkpoints",
     model_name: str = "ann",
     scenario: str = "class",
     epochs: int = 10,
@@ -231,8 +231,8 @@ def run_sweep(
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", default="data")
-    parser.add_argument("--output", default="results/ewc_lambda_sweep.json")
-    parser.add_argument("--checkpoint-dir", default="results/ewc_checkpoints")
+    parser.add_argument("--output", default="raw_results/ewc_lambda_sweep.json")
+    parser.add_argument("--checkpoint-dir", default="raw_results/ewc_checkpoints")
     parser.add_argument("--model", choices=("ann", "snn"), default="ann")
     parser.add_argument("--scenario", choices=("class", "task"), default="class")
     parser.add_argument("--epochs", type=int, default=10)

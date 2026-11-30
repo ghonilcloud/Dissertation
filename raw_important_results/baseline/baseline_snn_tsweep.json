@@ -1,0 +1,1657 @@
+{
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1011
+  ],
+  "conditions": [
+    {
+      "epochs": 5,
+      "snn_time_steps": 2,
+      "scenario": "task",
+      "snn": {
+        "runs": [
+          {
+            "seed": 42,
+            "scenario": "task",
+            "tasks": [
+              {
+                "task": 1,
+                "classes": [
+                  "airplane",
+                  "automobile"
+                ],
+                "current_task_accuracy": 0.8295,
+                "seen_accuracy": 0.8295,
+                "previous_task_accuracy": {},
+                "average_accuracy": 0.8295,
+                "forgetting": {},
+                "training_loss": [
+                  0.5213479690159424,
+                  0.4454695737060112,
+                  0.4223730526392973,
+                  0.40797883800313445,
+                  0.40035411149640626
+                ],
+                "training_time_seconds": 25.09343579999404,
+                "task_accuracies": [
+                  0.8295
+                ]
+              },
+              {
+                "task": 2,
+                "classes": [
+                  "bird",
+                  "cat"
+                ],
+                "current_task_accuracy": 0.717,
+                "seen_accuracy": 0.73825,
+                "previous_task_accuracy": {
+                  "task_1": 0.7595
+                },
+                "average_accuracy": 0.73825,
+                "forgetting": {
+                  "task_1": 0.07000000000000006
+                },
+                "training_loss": [
+                  0.5945522717282742,
+                  0.5393562494199488,
+                  0.5381071673163885,
+                  0.5377090837382064,
+                  0.5287609111659134
+                ],
+                "training_time_seconds": 32.245857700007036,
+                "task_accuracies": [
+                  0.7595,
+                  0.717
+                ]
+              },
+              {
+                "task": 3,
+                "classes": [
+                  "deer",
+                  "dog"
+                ],
+                "current_task_accuracy": 0.738,
+                "seen_accuracy": 0.6808333333333333,
+                "previous_task_accuracy": {
+                  "task_1": 0.6025,
+                  "task_2": 0.702
+                },
+                "average_accuracy": 0.6808333333333333,
+                "forgetting": {
+                  "task_1": 0.22699999999999998,
+                  "task_2": 0.015000000000000013
+                },
+                "training_loss": [
+                  0.5561707325374023,
+                  0.508944687964041,
+                  0.4999602708635451,
+                  0.4929281937170632,
+                  0.4964710866348653
+                ],
+                "training_time_seconds": 42.92159869999159,
+                "task_accuracies": [
+                  0.6025,
+                  0.702,
+                  0.738
+                ]
+              },
+              {
+                "task": 4,
+                "classes": [
+                  "frog",
+                  "horse"
+                ],
+                "current_task_accuracy": 0.7905,
+                "seen_accuracy": 0.6795,
+                "previous_task_accuracy": {
+                  "task_1": 0.6345,
+                  "task_2": 0.6065,
+                  "task_3": 0.6865
+                },
+                "average_accuracy": 0.6795,
+                "forgetting": {
+                  "task_1": 0.19500000000000006,
+                  "task_2": 0.11049999999999993,
+                  "task_3": 0.05149999999999999
+                },
+                "training_loss": [
+                  0.5660378797144829,
+                  0.47571290821968754,
+                  0.4264374488516699,
+                  0.4150458261182037,
+                  0.40663897198966786
+                ],
+                "training_time_seconds": 34.007118599984096,
+                "task_accuracies": [
+                  0.6345,
+                  0.6065,
+                  0.6865,
+                  0.7905
+                ]
+              },
+              {
+                "task": 5,
+                "classes": [
+                  "ship",
+                  "truck"
+                ],
+                "current_task_accuracy": 0.8085,
+                "seen_accuracy": 0.6272,
+                "previous_task_accuracy": {
+                  "task_1": 0.6205,
+                  "task_2": 0.5175,
+                  "task_3": 0.652,
+                  "task_4": 0.5375
+                },
+                "average_accuracy": 0.6272,
+                "forgetting": {
+                  "task_1": 0.20899999999999996,
+                  "task_2": 0.1995,
+                  "task_3": 0.08599999999999997,
+                  "task_4": 0.253
+                },
+                "training_loss": [
+                  0.5375891497618035,
+                  0.46357414579089684,
+                  0.44714738372005997,
+                  0.43288768054563787,
+                  0.4224133038822609
+                ],
+                "training_time_seconds": 33.10833789999015,
+                "task_accuracies": [
+                  0.6205,
+                  0.5175,
+                  0.652,
+                  0.5375,
+                  0.8085
+                ]
+              }
+            ],
+            "final_accuracy": 0.6272,
+            "final_seen_accuracy": 0.6272,
+            "total_training_time_seconds": 167.3763486999669
+          },
+          {
+            "seed": 123,
+            "scenario": "task",
+            "tasks": [
+              {
+                "task": 1,
+                "classes": [
+                  "airplane",
+                  "automobile"
+                ],
+                "current_task_accuracy": 0.802,
+                "seen_accuracy": 0.802,
+                "previous_task_accuracy": {},
+                "average_accuracy": 0.802,
+                "forgetting": {},
+                "training_loss": [
+                  0.5240752629086941,
+                  0.4467192333710345,
+                  0.42913787576216683,
+                  0.4108954709541949,
+                  0.4073550093777572
+                ],
+                "training_time_seconds": 30.572735199995805,
+                "task_accuracies": [
+                  0.802
+                ]
+              },
+              {
+                "task": 2,
+                "classes": [
+                  "bird",
+                  "cat"
+                ],
+                "current_task_accuracy": 0.735,
+                "seen_accuracy": 0.6890000000000001,
+                "previous_task_accuracy": {
+                  "task_1": 0.643
+                },
+                "average_accuracy": 0.6890000000000001,
+                "forgetting": {
+                  "task_1": 0.15900000000000003
+                },
+                "training_loss": [
+                  0.5998283409619634,
+                  0.548649207700657,
+                  0.5386810585667815,
+                  0.5366893652119215,
+                  0.522417465342751
+                ],
+                "training_time_seconds": 30.41358739999123,
+                "task_accuracies": [
+                  0.643,
+                  0.735
+                ]
+              },
+              {
+                "task": 3,
+                "classes": [
+                  "deer",
+                  "dog"
+                ],
+                "current_task_accuracy": 0.7235,
+                "seen_accuracy": 0.6501666666666667,
+                "previous_task_accuracy": {
+                  "task_1": 0.598,
+                  "task_2": 0.629
+                },
+                "average_accuracy": 0.6501666666666667,
+                "forgetting": {
+                  "task_1": 0.20400000000000007,
+                  "task_2": 0.10599999999999998
+                },
+                "training_loss": [
+                  0.5468260419519642,
+                  0.513686435132087,
+                  0.5056951864610745,
+                  0.4977737966972061,
+                  0.4890601020070571
+                ],
+                "training_time_seconds": 31.723519299994223,
+                "task_accuracies": [
+                  0.598,
+                  0.629,
+                  0.7235
+                ]
+              },
+              {
+                "task": 4,
+                "classes": [
+                  "frog",
+                  "horse"
+                ],
+                "current_task_accuracy": 0.823,
+                "seen_accuracy": 0.666375,
+                "previous_task_accuracy": {
+                  "task_1": 0.646,
+                  "task_2": 0.546,
+                  "task_3": 0.6505
+                },
+                "average_accuracy": 0.666375,
+                "forgetting": {
+                  "task_1": 0.15600000000000003,
+                  "task_2": 0.18899999999999995,
+                  "task_3": 0.07300000000000006
+                },
+                "training_loss": [
+                  0.5679188404656663,
+                  0.48200083835215507,
+                  0.4344753102411198,
+                  0.4290280413778522,
+                  0.39713526602032817
+                ],
+                "training_time_seconds": 33.77802140000858,
+                "task_accuracies": [
+                  0.646,
+                  0.546,
+                  0.6505,
+                  0.823
+                ]
+              },
+              {
+                "task": 5,
+                "classes": [
+                  "ship",
+                  "truck"
+                ],
+                "current_task_accuracy": 0.769,
+                "seen_accuracy": 0.6607000000000001,
+                "previous_task_accuracy": {
+                  "task_1": 0.666,
+                  "task_2": 0.5395,
+                  "task_3": 0.636,
+                  "task_4": 0.693
+                },
+                "average_accuracy": 0.6607000000000001,
+                "forgetting": {
+                  "task_1": 0.136,
+                  "task_2": 0.1955,
+                  "task_3": 0.08750000000000002,
+                  "task_4": 0.13
+                },
+                "training_loss": [
+                  0.5413152707528465,
+                  0.4748293195344225,
+                  0.4492989397501644,
+                  0.43000317789331266,
+                  0.4222533710395234
+                ],
+                "training_time_seconds": 33.11166329999105,
+                "task_accuracies": [
+                  0.666,
+                  0.5395,
+                  0.636,
+                  0.693,
+                  0.769
+                ]
+              }
+            ],
+            "final_accuracy": 0.6607000000000001,
+            "final_seen_accuracy": 0.6607000000000001,
+            "total_training_time_seconds": 159.5995265999809
+          },
+          {
+            "seed": 456,
+            "scenario": "task",
+            "tasks": [
+              {
+                "task": 1,
+                "classes": [
+                  "airplane",
+                  "automobile"
+                ],
+                "current_task_accuracy": 0.833,
+                "seen_accuracy": 0.833,
+                "previous_task_accuracy": {},
+                "average_accuracy": 0.833,
+                "forgetting": {},
+                "training_loss": [
+                  0.530038857384573,
+                  0.458323080705691,
+                  0.42733181616928007,
+                  0.4187330218810069,
+                  0.4049074172596388
+                ],
+                "training_time_seconds": 23.23916110000573,
+                "task_accuracies": [
+                  0.833
+                ]
+              },
+              {
+                "task": 2,
+                "classes": [
+                  "bird",
+                  "cat"
+                ],
+                "current_task_accuracy": 0.693,
+                "seen_accuracy": 0.6685,
+                "previous_task_accuracy": {
+                  "task_1": 0.644
+                },
+                "average_accuracy": 0.6685,
+                "forgetting": {
+                  "task_1": 0.18899999999999995
+                },
+                "training_loss": [
+                  0.6053442185438132,
+                  0.5479693940923184,
+                  0.5408997675286064,
+                  0.5344293611713603,
+                  0.535479689700694
+                ],
+                "training_time_seconds": 30.25790229998529,
+                "task_accuracies": [
+                  0.644,
+                  0.693
+                ]
+              },
+              {
+                "task": 3,
+                "classes": [
+                  "deer",
+                  "dog"
+                ],
+                "current_task_accuracy": 0.7265,
+                "seen_accuracy": 0.6458333333333334,
+                "previous_task_accuracy": {
+                  "task_1": 0.5735,
+                  "task_2": 0.6375
+                },
+                "average_accuracy": 0.6458333333333334,
+                "forgetting": {
+                  "task_1": 0.25949999999999995,
+                  "task_2": 0.055499999999999994
+                },
+                "training_loss": [
+                  0.5510553789289692,
+                  0.5168420774272725,
+                  0.5076949830296673,
+                  0.49523129342477534,
+                  0.48261255101312567
+                ],
+                "training_time_seconds": 33.328233799984446,
+                "task_accuracies": [
+                  0.5735,
+                  0.6375,
+                  0.7265
+                ]
+              },
+              {
+                "task": 4,
+                "classes": [
+                  "frog",
+                  "horse"
+                ],
+                "current_task_accuracy": 0.813,
+                "seen_accuracy": 0.658625,
+                "previous_task_accuracy": {
+                  "task_1": 0.5635,
+                  "task_2": 0.63,
+                  "task_3": 0.628
+                },
+                "average_accuracy": 0.658625,
+                "forgetting": {
+                  "task_1": 0.26949999999999996,
+                  "task_2": 0.06299999999999994,
+                  "task_3": 0.09850000000000003
+                },
+                "training_loss": [
+                  0.5812778122062925,
+                  0.48167384651642814,
+                  0.4336609874345079,
+                  0.42526293555392497,
+                  0.40141869572144523
+                ],
+                "training_time_seconds": 35.314954500005115,
+                "task_accuracies": [
+                  0.5635,
+                  0.63,
+                  0.628,
+                  0.813
+                ]
+              },
+              {
+                "task": 5,
+                "classes": [
+                  "ship",
+                  "truck"
+                ],
+                "current_task_accuracy": 0.814,
+                "seen_accuracy": 0.6426999999999999,
+                "previous_task_accuracy": {
+                  "task_1": 0.5675,
+                  "task_2": 0.5385,
+                  "task_3": 0.611,
+                  "task_4": 0.6825
+                },
+                "average_accuracy": 0.6426999999999999,
+                "forgetting": {
+                  "task_1": 0.26549999999999996,
+                  "task_2": 0.15449999999999997,
+                  "task_3": 0.11550000000000005,
+                  "task_4": 0.13049999999999995
+                },
+                "training_loss": [
+                  0.5472711011578765,
+                  0.4697799701479417,
+                  0.44265444274944593,
+                  0.4257651886230783,
+                  0.43020659156992463
+                ],
+                "training_time_seconds": 33.4370762000035,
+                "task_accuracies": [
+                  0.5675,
+                  0.5385,
+                  0.611,
+                  0.6825,
+                  0.814
+                ]
+              }
+            ],
+            "final_accuracy": 0.6426999999999999,
+            "final_seen_accuracy": 0.6426999999999999,
+            "total_training_time_seconds": 155.57732789998408
+          },
+          {
+            "seed": 789,
+            "scenario": "task",
+            "tasks": [
+              {
+                "task": 1,
+                "classes": [
+                  "airplane",
+                  "automobile"
+                ],
+                "current_task_accuracy": 0.8235,
+                "seen_accuracy": 0.8235,
+                "previous_task_accuracy": {},
+                "average_accuracy": 0.8235,
+                "forgetting": {},
+                "training_loss": [
+                  0.5346613001974323,
+                  0.4521985691559466,
+                  0.4230214353603653,
+                  0.41469031270546247,
+                  0.4092751786678652
+                ],
+                "training_time_seconds": 22.210265500005335,
+                "task_accuracies": [
+                  0.8235
+                ]
+              },
+              {
+                "task": 2,
+                "classes": [
+                  "bird",
+                  "cat"
+                ],
+                "current_task_accuracy": 0.727,
+                "seen_accuracy": 0.7322500000000001,
+                "previous_task_accuracy": {
+                  "task_1": 0.7375
+                },
+                "average_accuracy": 0.7322500000000001,
+                "forgetting": {
+                  "task_1": 0.08599999999999997
+                },
+                "training_loss": [
+                  0.5925629512418674,
+                  0.5408418850053714,
+                  0.5372195798384992,
+                  0.5301464128343365,
+                  0.5278313955928706
+                ],
+                "training_time_seconds": 29.04840410000179,
+                "task_accuracies": [
+                  0.7375,
+                  0.727
+                ]
+              },
+              {
+                "task": 3,
+                "classes": [
+                  "deer",
+                  "dog"
+                ],
+                "current_task_accuracy": 0.739,
+                "seen_accuracy": 0.7128333333333333,
+                "previous_task_accuracy": {
+                  "task_1": 0.69,
+                  "task_2": 0.7095
+                },
+                "average_accuracy": 0.7128333333333333,
+                "forgetting": {
+                  "task_1": 0.13350000000000006,
+                  "task_2": 0.01749999999999996
+                },
+                "training_loss": [
+                  0.5492917223821713,
+                  0.5181477760212331,
+                  0.4990583330015593,
+                  0.49731233980082257,
+                  0.49211697676513766
+                ],
+                "training_time_seconds": 30.95902529999148,
+                "task_accuracies": [
+                  0.69,
+                  0.7095,
+                  0.739
+                ]
+              },
+              {
+                "task": 4,
+                "classes": [
+                  "frog",
+                  "horse"
+                ],
+                "current_task_accuracy": 0.837,
+                "seen_accuracy": 0.700125,
+                "previous_task_accuracy": {
+                  "task_1": 0.679,
+                  "task_2": 0.5785,
+                  "task_3": 0.706
+                },
+                "average_accuracy": 0.700125,
+                "forgetting": {
+                  "task_1": 0.14449999999999996,
+                  "task_2": 0.14849999999999997,
+                  "task_3": 0.03300000000000003
+                },
+                "training_loss": [
+                  0.5616211770456049,
+                  0.4731062503555153,
+                  0.43274984254112725,
+                  0.4154991824415666,
+                  0.40294267708742165
+                ],
+                "training_time_seconds": 33.202742900000885,
+                "task_accuracies": [
+                  0.679,
+                  0.5785,
+                  0.706,
+                  0.837
+                ]
+              },
+              {
+                "task": 5,
+                "classes": [
+                  "ship",
+                  "truck"
+                ],
+                "current_task_accuracy": 0.821,
+                "seen_accuracy": 0.6413,
+                "previous_task_accuracy": {
+                  "task_1": 0.5775,
+                  "task_2": 0.511,
+                  "task_3": 0.647,
+                  "task_4": 0.65
+                },
+                "average_accuracy": 0.6413,
+                "forgetting": {
+                  "task_1": 0.246,
+                  "task_2": 0.21599999999999997,
+                  "task_3": 0.09199999999999997,
+                  "task_4": 0.18699999999999994
+                },
+                "training_loss": [
+                  0.5400904669791837,
+                  0.4699540074113049,
+                  0.44401274376277683,
+                  0.42558908424799957,
+                  0.4233528594427471
+                ],
+                "training_time_seconds": 33.31927830001223,
+                "task_accuracies": [
+                  0.5775,
+                  0.511,
+                  0.647,
+                  0.65,
+                  0.821
+                ]
+              }
+            ],
+            "final_accuracy": 0.6413,
+            "final_seen_accuracy": 0.6413,
+            "total_training_time_seconds": 148.73971610001172
+          },
+          {
+            "seed": 1011,
+            "scenario": "task",
+            "tasks": [
+              {
+                "task": 1,
+                "classes": [
+                  "airplane",
+                  "automobile"
+                ],
+                "current_task_accuracy": 0.8075,
+                "seen_accuracy": 0.8075,
+                "previous_task_accuracy": {},
+                "average_accuracy": 0.8075,
+                "forgetting": {},
+                "training_loss": [
+                  0.5188979129248028,
+                  0.4501004249234743,
+                  0.43259868327575396,
+                  0.4182630034187172,
+                  0.4046110944657386
+                ],
+                "training_time_seconds": 23.83634430001257,
+                "task_accuracies": [
+                  0.8075
+                ]
+              },
+              {
+                "task": 2,
+                "classes": [
+                  "bird",
+                  "cat"
+                ],
+                "current_task_accuracy": 0.719,
+                "seen_accuracy": 0.6785,
+                "previous_task_accuracy": {
+                  "task_1": 0.638
+                },
+                "average_accuracy": 0.6785,
+                "forgetting": {
+                  "task_1": 0.16949999999999998
+                },
+                "training_loss": [
+                  0.5939952587779564,
+                  0.5500249036505253,
+                  0.533963297364078,
+                  0.5292824929273581,
+                  0.5301418749591972
+                ],
+                "training_time_seconds": 29.39354540000204,
+                "task_accuracies": [
+                  0.638,
+                  0.719
+                ]
+              },
+              {
+                "task": 3,
+                "classes": [
+                  "deer",
+                  "dog"
+                ],
+                "current_task_accuracy": 0.728,
+                "seen_accuracy": 0.66,
+                "previous_task_accuracy": {
+                  "task_1": 0.559,
+                  "task_2": 0.693
+                },
+                "average_accuracy": 0.66,
+                "forgetting": {
+                  "task_1": 0.24849999999999994,
+                  "task_2": 0.026000000000000023
+                },
+                "training_loss": [
+                  0.5507704970202868,
+                  0.5181629865229884,
+                  0.5075035819524452,
+                  0.493841314240347,
+                  0.48854057811483553
+                ],
+                "training_time_seconds": 30.002831199992215,
+                "task_accuracies": [
+                  0.559,
+                  0.693,
+                  0.728
+                ]
+              },
+              {
+                "task": 4,
+                "classes": [
+                  "frog",
+                  "horse"
+                ],
+                "current_task_accuracy": 0.8315,
+                "seen_accuracy": 0.67275,
+                "previous_task_accuracy": {
+                  "task_1": 0.581,
+                  "task_2": 0.6355,
+                  "task_3": 0.643
+                },
+                "average_accuracy": 0.67275,
+                "forgetting": {
+                  "task_1": 0.22650000000000003,
+                  "task_2": 0.08350000000000002,
+                  "task_3": 0.08499999999999996
+                },
+                "training_loss": [
+                  0.5571224278287042,
+                  0.4698059770125377,
+                  0.43573484013352215,
+                  0.41958416149586064,
+                  0.4001026146019561
+                ],
+                "training_time_seconds": 31.768693199992413,
+                "task_accuracies": [
+                  0.581,
+                  0.6355,
+                  0.643,
+                  0.8315
+                ]
+              },
+              {
+                "task": 5,
+                "classes": [
+                  "ship",
+                  "truck"
+                ],
+                "current_task_accuracy": 0.822,
+                "seen_accuracy": 0.6388999999999999,
+                "previous_task_accuracy": {
+                  "task_1": 0.569,
+                  "task_2": 0.538,
+                  "task_3": 0.6385,
+                  "task_4": 0.627
+                },
+                "average_accuracy": 0.6388999999999999,
+                "forgetting": {
+                  "task_1": 0.23850000000000005,
+                  "task_2": 0.18099999999999994,
+                  "task_3": 0.08950000000000002,
+                  "task_4": 0.20450000000000002
+                },
+                "training_loss": [
+                  0.5387234495410437,
+                  0.46445267902144904,
+                  0.4442616037175625,
+                  0.42366300202623197,
+                  0.41943656568285786
+                ],
+                "training_time_seconds": 32.80397280000034,
+                "task_accuracies": [
+                  0.569,
+                  0.538,
+                  0.6385,
+                  0.627,
+                  0.822
+                ]
+              }
+            ],
+            "final_accuracy": 0.6388999999999999,
+            "final_seen_accuracy": 0.6388999999999999,
+            "total_training_time_seconds": 147.80538689999958
+          }
+        ],
+        "mean_final_accuracy": 0.6421600000000001,
+        "mean_final_seen_accuracy": 0.6421600000000001,
+        "training_time_total_seconds": 779.0983061999432,
+        "training_time_mean_seconds_per_seed": 155.81966123998865
+      }
+    },
+    {
+      "epochs": 5,
+      "snn_time_steps": 4,
+      "scenario": "task",
+      "snn": {
+        "runs": [
+          {
+            "seed": 42,
+            "scenario": "task",
+            "tasks": [
+              {
+                "task": 1,
+                "classes": [
+                  "airplane",
+                  "automobile"
+                ],
+                "current_task_accuracy": 0.822,
+                "seen_accuracy": 0.822,
+                "previous_task_accuracy": {},
+                "average_accuracy": 0.822,
+                "forgetting": {},
+                "training_loss": [
+                  0.5166213746312298,
+                  0.44259595003309127,
+                  0.42413653867154183,
+                  0.40379109299635585,
+                  0.40186678759659394
+                ],
+                "training_time_seconds": 39.67941549999523,
+                "task_accuracies": [
+                  0.822
+                ]
+              },
+              {
+                "task": 2,
+                "classes": [
+                  "bird",
+                  "cat"
+                ],
+                "current_task_accuracy": 0.732,
+                "seen_accuracy": 0.752,
+                "previous_task_accuracy": {
+                  "task_1": 0.772
+                },
+                "average_accuracy": 0.752,
+                "forgetting": {
+                  "task_1": 0.04999999999999993
+                },
+                "training_loss": [
+                  0.5940689040890222,
+                  0.540501137700262,
+                  0.5351130328600919,
+                  0.540409105110772,
+                  0.526969934188867
+                ],
+                "training_time_seconds": 53.45917980000377,
+                "task_accuracies": [
+                  0.772,
+                  0.732
+                ]
+              },
+              {
+                "task": 3,
+                "classes": [
+                  "deer",
+                  "dog"
+                ],
+                "current_task_accuracy": 0.7355,
+                "seen_accuracy": 0.6846666666666666,
+                "previous_task_accuracy": {
+                  "task_1": 0.6275,
+                  "task_2": 0.691
+                },
+                "average_accuracy": 0.6846666666666666,
+                "forgetting": {
+                  "task_1": 0.1945,
+                  "task_2": 0.041000000000000036
+                },
+                "training_loss": [
+                  0.5520900778378113,
+                  0.5060731010346473,
+                  0.4958036142059519,
+                  0.4909208205681813,
+                  0.4922581367854831
+                ],
+                "training_time_seconds": 58.802190500020515,
+                "task_accuracies": [
+                  0.6275,
+                  0.691,
+                  0.7355
+                ]
+              },
+              {
+                "task": 4,
+                "classes": [
+                  "frog",
+                  "horse"
+                ],
+                "current_task_accuracy": 0.793,
+                "seen_accuracy": 0.661625,
+                "previous_task_accuracy": {
+                  "task_1": 0.6105,
+                  "task_2": 0.5815,
+                  "task_3": 0.6615
+                },
+                "average_accuracy": 0.661625,
+                "forgetting": {
+                  "task_1": 0.2114999999999999,
+                  "task_2": 0.15049999999999997,
+                  "task_3": 0.07400000000000007
+                },
+                "training_loss": [
+                  0.5698123759106745,
+                  0.4716000851196579,
+                  0.431310160627848,
+                  0.41098160042038445,
+                  0.40467483144772204
+                ],
+                "training_time_seconds": 58.71776030000183,
+                "task_accuracies": [
+                  0.6105,
+                  0.5815,
+                  0.6615,
+                  0.793
+                ]
+              },
+              {
+                "task": 5,
+                "classes": [
+                  "ship",
+                  "truck"
+                ],
+                "current_task_accuracy": 0.8025,
+                "seen_accuracy": 0.6619999999999999,
+                "previous_task_accuracy": {
+                  "task_1": 0.6645,
+                  "task_2": 0.5515,
+                  "task_3": 0.6355,
+                  "task_4": 0.656
+                },
+                "average_accuracy": 0.6619999999999999,
+                "forgetting": {
+                  "task_1": 0.15749999999999997,
+                  "task_2": 0.1805,
+                  "task_3": 0.10000000000000009,
+                  "task_4": 0.137
+                },
+                "training_loss": [
+                  0.537148734814004,
+                  0.46304138514060006,
+                  0.44259989865218535,
+                  0.4339663341075559,
+                  0.41174753066859665
+                ],
+                "training_time_seconds": 56.54891499999212,
+                "task_accuracies": [
+                  0.6645,
+                  0.5515,
+                  0.6355,
+                  0.656,
+                  0.8025
+                ]
+              }
+            ],
+            "final_accuracy": 0.6619999999999999,
+            "final_seen_accuracy": 0.6619999999999999,
+            "total_training_time_seconds": 267.20746110001346
+          },
+          {
+            "seed": 123,
+            "scenario": "task",
+            "tasks": [
+              {
+                "task": 1,
+                "classes": [
+                  "airplane",
+                  "automobile"
+                ],
+                "current_task_accuracy": 0.794,
+                "seen_accuracy": 0.794,
+                "previous_task_accuracy": {},
+                "average_accuracy": 0.794,
+                "forgetting": {},
+                "training_loss": [
+                  0.5215143425555169,
+                  0.4448762932155706,
+                  0.42201660215100156,
+                  0.40071260268929637,
+                  0.4067210966273199
+                ],
+                "training_time_seconds": 38.505009699991206,
+                "task_accuracies": [
+                  0.794
+                ]
+              },
+              {
+                "task": 2,
+                "classes": [
+                  "bird",
+                  "cat"
+                ],
+                "current_task_accuracy": 0.728,
+                "seen_accuracy": 0.727,
+                "previous_task_accuracy": {
+                  "task_1": 0.726
+                },
+                "average_accuracy": 0.727,
+                "forgetting": {
+                  "task_1": 0.06800000000000006
+                },
+                "training_loss": [
+                  0.5973716789408575,
+                  0.5470800950557371,
+                  0.537681446799749,
+                  0.5347561907919147,
+                  0.5264159376862683
+                ],
+                "training_time_seconds": 51.00550729999668,
+                "task_accuracies": [
+                  0.726,
+                  0.728
+                ]
+              },
+              {
+                "task": 3,
+                "classes": [
+                  "deer",
+                  "dog"
+                ],
+                "current_task_accuracy": 0.733,
+                "seen_accuracy": 0.6920000000000001,
+                "previous_task_accuracy": {
+                  "task_1": 0.648,
+                  "task_2": 0.695
+                },
+                "average_accuracy": 0.6920000000000001,
+                "forgetting": {
+                  "task_1": 0.14600000000000002,
+                  "task_2": 0.03300000000000003
+                },
+                "training_loss": [
+                  0.5467496242704271,
+                  0.5097441243219979,
+                  0.5034157275399075,
+                  0.49481843166713474,
+                  0.48430417798742464
+                ],
+                "training_time_seconds": 55.41736839999794,
+                "task_accuracies": [
+                  0.648,
+                  0.695,
+                  0.733
+                ]
+              },
+              {
+                "task": 4,
+                "classes": [
+                  "frog",
+                  "horse"
+                ],
+                "current_task_accuracy": 0.8205,
+                "seen_accuracy": 0.67,
+                "previous_task_accuracy": {
+                  "task_1": 0.649,
+                  "task_2": 0.5845,
+                  "task_3": 0.626
+                },
+                "average_accuracy": 0.67,
+                "forgetting": {
+                  "task_1": 0.14500000000000002,
+                  "task_2": 0.14349999999999996,
+                  "task_3": 0.10699999999999998
+                },
+                "training_loss": [
+                  0.5719196343723731,
+                  0.48809628471543515,
+                  0.4383724803411508,
+                  0.42042288825481755,
+                  0.3964241565782813
+                ],
+                "training_time_seconds": 58.130750600015745,
+                "task_accuracies": [
+                  0.649,
+                  0.5845,
+                  0.626,
+                  0.8205
+                ]
+              },
+              {
+                "task": 5,
+                "classes": [
+                  "ship",
+                  "truck"
+                ],
+                "current_task_accuracy": 0.787,
+                "seen_accuracy": 0.6711,
+                "previous_task_accuracy": {
+                  "task_1": 0.6465,
+                  "task_2": 0.5185,
+                  "task_3": 0.6375,
+                  "task_4": 0.766
+                },
+                "average_accuracy": 0.6711,
+                "forgetting": {
+                  "task_1": 0.14750000000000008,
+                  "task_2": 0.20950000000000002,
+                  "task_3": 0.09550000000000003,
+                  "task_4": 0.05449999999999999
+                },
+                "training_loss": [
+                  0.5503616208517099,
+                  0.47981592748738544,
+                  0.4420443550695347,
+                  0.4343245195437081,
+                  0.4219318473640877
+                ],
+                "training_time_seconds": 56.50790729999426,
+                "task_accuracies": [
+                  0.6465,
+                  0.5185,
+                  0.6375,
+                  0.766,
+                  0.787
+                ]
+              }
+            ],
+            "final_accuracy": 0.6711,
+            "final_seen_accuracy": 0.6711,
+            "total_training_time_seconds": 259.5665432999958
+          },
+          {
+            "seed": 456,
+            "scenario": "task",
+            "tasks": [
+              {
+                "task": 1,
+                "classes": [
+                  "airplane",
+                  "automobile"
+                ],
+                "current_task_accuracy": 0.828,
+                "seen_accuracy": 0.828,
+                "previous_task_accuracy": {},
+                "average_accuracy": 0.828,
+                "forgetting": {},
+                "training_loss": [
+                  0.5240538308892069,
+                  0.44936454447009894,
+                  0.4267103498495078,
+                  0.4126622778705404,
+                  0.4003280352188062
+                ],
+                "training_time_seconds": 39.397727600007784,
+                "task_accuracies": [
+                  0.828
+                ]
+              },
+              {
+                "task": 2,
+                "classes": [
+                  "bird",
+                  "cat"
+                ],
+                "current_task_accuracy": 0.702,
+                "seen_accuracy": 0.6725,
+                "previous_task_accuracy": {
+                  "task_1": 0.643
+                },
+                "average_accuracy": 0.6725,
+                "forgetting": {
+                  "task_1": 0.18499999999999994
+                },
+                "training_loss": [
+                  0.5982999533792085,
+                  0.5469173939922188,
+                  0.541893192484409,
+                  0.537501986645445,
+                  0.5330053330222263
+                ],
+                "training_time_seconds": 52.38102499998058,
+                "task_accuracies": [
+                  0.643,
+                  0.702
+                ]
+              },
+              {
+                "task": 3,
+                "classes": [
+                  "deer",
+                  "dog"
+                ],
+                "current_task_accuracy": 0.731,
+                "seen_accuracy": 0.6666666666666666,
+                "previous_task_accuracy": {
+                  "task_1": 0.5895,
+                  "task_2": 0.6795
+                },
+                "average_accuracy": 0.6666666666666666,
+                "forgetting": {
+                  "task_1": 0.23849999999999993,
+                  "task_2": 0.022499999999999964
+                },
+                "training_loss": [
+                  0.5484035535703732,
+                  0.5116713405409946,
+                  0.502909444178207,
+                  0.49198831787592245,
+                  0.4822988860969302
+                ],
+                "training_time_seconds": 56.90590829998837,
+                "task_accuracies": [
+                  0.5895,
+                  0.6795,
+                  0.731
+                ]
+              },
+              {
+                "task": 4,
+                "classes": [
+                  "frog",
+                  "horse"
+                ],
+                "current_task_accuracy": 0.823,
+                "seen_accuracy": 0.67575,
+                "previous_task_accuracy": {
+                  "task_1": 0.545,
+                  "task_2": 0.6625,
+                  "task_3": 0.6725
+                },
+                "average_accuracy": 0.67575,
+                "forgetting": {
+                  "task_1": 0.2829999999999999,
+                  "task_2": 0.03949999999999998,
+                  "task_3": 0.058499999999999996
+                },
+                "training_loss": [
+                  0.5825307565399364,
+                  0.4758353342738333,
+                  0.43418390426454667,
+                  0.4227399256410478,
+                  0.40098302764228627
+                ],
+                "training_time_seconds": 57.362366999994265,
+                "task_accuracies": [
+                  0.545,
+                  0.6625,
+                  0.6725,
+                  0.823
+                ]
+              },
+              {
+                "task": 5,
+                "classes": [
+                  "ship",
+                  "truck"
+                ],
+                "current_task_accuracy": 0.8095,
+                "seen_accuracy": 0.6632,
+                "previous_task_accuracy": {
+                  "task_1": 0.632,
+                  "task_2": 0.619,
+                  "task_3": 0.6535,
+                  "task_4": 0.602
+                },
+                "average_accuracy": 0.6632,
+                "forgetting": {
+                  "task_1": 0.19599999999999995,
+                  "task_2": 0.08299999999999996,
+                  "task_3": 0.07750000000000001,
+                  "task_4": 0.22099999999999997
+                },
+                "training_loss": [
+                  0.5408395653284048,
+                  0.46761562250837496,
+                  0.43924321026741703,
+                  0.4233979088596151,
+                  0.4260062756417673
+                ],
+                "training_time_seconds": 56.52174009999726,
+                "task_accuracies": [
+                  0.632,
+                  0.619,
+                  0.6535,
+                  0.602,
+                  0.8095
+                ]
+              }
+            ],
+            "final_accuracy": 0.6632,
+            "final_seen_accuracy": 0.6632,
+            "total_training_time_seconds": 262.56876799996826
+          },
+          {
+            "seed": 789,
+            "scenario": "task",
+            "tasks": [
+              {
+                "task": 1,
+                "classes": [
+                  "airplane",
+                  "automobile"
+                ],
+                "current_task_accuracy": 0.828,
+                "seen_accuracy": 0.828,
+                "previous_task_accuracy": {},
+                "average_accuracy": 0.828,
+                "forgetting": {},
+                "training_loss": [
+                  0.528758574890185,
+                  0.4480884837198861,
+                  0.4239523380617552,
+                  0.4085851896412765,
+                  0.4043339464483382
+                ],
+                "training_time_seconds": 39.53002540001762,
+                "task_accuracies": [
+                  0.828
+                ]
+              },
+              {
+                "task": 2,
+                "classes": [
+                  "bird",
+                  "cat"
+                ],
+                "current_task_accuracy": 0.7205,
+                "seen_accuracy": 0.7242500000000001,
+                "previous_task_accuracy": {
+                  "task_1": 0.728
+                },
+                "average_accuracy": 0.7242500000000001,
+                "forgetting": {
+                  "task_1": 0.09999999999999998
+                },
+                "training_loss": [
+                  0.5922993274429177,
+                  0.542244618452048,
+                  0.5371919749658319,
+                  0.5303646348699739,
+                  0.5275185213813299
+                ],
+                "training_time_seconds": 52.466431600012584,
+                "task_accuracies": [
+                  0.728,
+                  0.7205
+                ]
+              },
+              {
+                "task": 3,
+                "classes": [
+                  "deer",
+                  "dog"
+                ],
+                "current_task_accuracy": 0.7355,
+                "seen_accuracy": 0.6708333333333334,
+                "previous_task_accuracy": {
+                  "task_1": 0.598,
+                  "task_2": 0.679
+                },
+                "average_accuracy": 0.6708333333333334,
+                "forgetting": {
+                  "task_1": 0.22999999999999998,
+                  "task_2": 0.04149999999999998
+                },
+                "training_loss": [
+                  0.5492582743680929,
+                  0.5169404937496668,
+                  0.49877198172520987,
+                  0.4937799572944641,
+                  0.48977238166181347
+                ],
+                "training_time_seconds": 58.31676650000736,
+                "task_accuracies": [
+                  0.598,
+                  0.679,
+                  0.7355
+                ]
+              },
+              {
+                "task": 4,
+                "classes": [
+                  "frog",
+                  "horse"
+                ],
+                "current_task_accuracy": 0.819,
+                "seen_accuracy": 0.667125,
+                "previous_task_accuracy": {
+                  "task_1": 0.5495,
+                  "task_2": 0.6055,
+                  "task_3": 0.6945
+                },
+                "average_accuracy": 0.667125,
+                "forgetting": {
+                  "task_1": 0.27849999999999997,
+                  "task_2": 0.11499999999999999,
+                  "task_3": 0.041000000000000036
+                },
+                "training_loss": [
+                  0.5677924080740048,
+                  0.4732705015170423,
+                  0.4352918644494648,
+                  0.4153914478006242,
+                  0.40101840639416175
+                ],
+                "training_time_seconds": 58.60082269998384,
+                "task_accuracies": [
+                  0.5495,
+                  0.6055,
+                  0.6945,
+                  0.819
+                ]
+              },
+              {
+                "task": 5,
+                "classes": [
+                  "ship",
+                  "truck"
+                ],
+                "current_task_accuracy": 0.8065,
+                "seen_accuracy": 0.649,
+                "previous_task_accuracy": {
+                  "task_1": 0.623,
+                  "task_2": 0.543,
+                  "task_3": 0.6405,
+                  "task_4": 0.632
+                },
+                "average_accuracy": 0.649,
+                "forgetting": {
+                  "task_1": 0.20499999999999996,
+                  "task_2": 0.1775,
+                  "task_3": 0.09500000000000008,
+                  "task_4": 0.18699999999999994
+                },
+                "training_loss": [
+                  0.5467722019817256,
+                  0.4655992807466773,
+                  0.44078752134419696,
+                  0.4275467127938814,
+                  0.41846924454351014
+                ],
+                "training_time_seconds": 57.40684969999711,
+                "task_accuracies": [
+                  0.623,
+                  0.543,
+                  0.6405,
+                  0.632,
+                  0.8065
+                ]
+              }
+            ],
+            "final_accuracy": 0.649,
+            "final_seen_accuracy": 0.649,
+            "total_training_time_seconds": 266.3208959000185
+          },
+          {
+            "seed": 1011,
+            "scenario": "task",
+            "tasks": [
+              {
+                "task": 1,
+                "classes": [
+                  "airplane",
+                  "automobile"
+                ],
+                "current_task_accuracy": 0.801,
+                "seen_accuracy": 0.801,
+                "previous_task_accuracy": {},
+                "average_accuracy": 0.801,
+                "forgetting": {},
+                "training_loss": [
+                  0.5152954093263119,
+                  0.4506548639339737,
+                  0.42867589675927464,
+                  0.4166289786749248,
+                  0.4029171355540239
+                ],
+                "training_time_seconds": 39.34058150000055,
+                "task_accuracies": [
+                  0.801
+                ]
+              },
+              {
+                "task": 2,
+                "classes": [
+                  "bird",
+                  "cat"
+                ],
+                "current_task_accuracy": 0.7155,
+                "seen_accuracy": 0.66625,
+                "previous_task_accuracy": {
+                  "task_1": 0.617
+                },
+                "average_accuracy": 0.66625,
+                "forgetting": {
+                  "task_1": 0.18400000000000005
+                },
+                "training_loss": [
+                  0.5903656135631513,
+                  0.548024211880527,
+                  0.5343543223187893,
+                  0.5243480047093162,
+                  0.5259913432447216
+                ],
+                "training_time_seconds": 52.6861615999951,
+                "task_accuracies": [
+                  0.617,
+                  0.7155
+                ]
+              },
+              {
+                "task": 3,
+                "classes": [
+                  "deer",
+                  "dog"
+                ],
+                "current_task_accuracy": 0.7295,
+                "seen_accuracy": 0.6743333333333332,
+                "previous_task_accuracy": {
+                  "task_1": 0.593,
+                  "task_2": 0.7005
+                },
+                "average_accuracy": 0.6743333333333332,
+                "forgetting": {
+                  "task_1": 0.20800000000000007,
+                  "task_2": 0.015000000000000013
+                },
+                "training_loss": [
+                  0.5447061631498458,
+                  0.512843991004968,
+                  0.5056548676913297,
+                  0.4887052001077918,
+                  0.4846951987924455
+                ],
+                "training_time_seconds": 57.77176659999532,
+                "task_accuracies": [
+                  0.593,
+                  0.7005,
+                  0.7295
+                ]
+              },
+              {
+                "task": 4,
+                "classes": [
+                  "frog",
+                  "horse"
+                ],
+                "current_task_accuracy": 0.8475,
+                "seen_accuracy": 0.659375,
+                "previous_task_accuracy": {
+                  "task_1": 0.5595,
+                  "task_2": 0.575,
+                  "task_3": 0.6555
+                },
+                "average_accuracy": 0.659375,
+                "forgetting": {
+                  "task_1": 0.24150000000000005,
+                  "task_2": 0.14050000000000007,
+                  "task_3": 0.07400000000000007
+                },
+                "training_loss": [
+                  0.5619572966913634,
+                  0.4759873876088782,
+                  0.4307388991494722,
+                  0.41703326094754134,
+                  0.39210955817488174
+                ],
+                "training_time_seconds": 58.16737049998483,
+                "task_accuracies": [
+                  0.5595,
+                  0.575,
+                  0.6555,
+                  0.8475
+                ]
+              },
+              {
+                "task": 5,
+                "classes": [
+                  "ship",
+                  "truck"
+                ],
+                "current_task_accuracy": 0.8125,
+                "seen_accuracy": 0.6229,
+                "previous_task_accuracy": {
+                  "task_1": 0.5785,
+                  "task_2": 0.5075,
+                  "task_3": 0.655,
+                  "task_4": 0.561
+                },
+                "average_accuracy": 0.6229,
+                "forgetting": {
+                  "task_1": 0.22250000000000003,
+                  "task_2": 0.20800000000000007,
+                  "task_3": 0.07450000000000001,
+                  "task_4": 0.2865
+                },
+                "training_loss": [
+                  0.5348862107796005,
+                  0.46736604126193854,
+                  0.4396007758907125,
+                  0.42231836575496046,
+                  0.41739341352559345
+                ],
+                "training_time_seconds": 56.58525849998114,
+                "task_accuracies": [
+                  0.5785,
+                  0.5075,
+                  0.655,
+                  0.561,
+                  0.8125
+                ]
+              }
+            ],
+            "final_accuracy": 0.6229,
+            "final_seen_accuracy": 0.6229,
+            "total_training_time_seconds": 264.55113869995694
+          }
+        ],
+        "mean_final_accuracy": 0.65364,
+        "mean_final_seen_accuracy": 0.65364,
+        "training_time_total_seconds": 1320.214806999953,
+        "training_time_mean_seconds_per_seed": 264.0429613999906
+      }
+    }
+  ]
+}

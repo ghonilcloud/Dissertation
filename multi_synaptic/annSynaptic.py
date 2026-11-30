@@ -232,6 +232,80 @@ class SynapticANN(nn.Module):
         return [float(layer.frozen.mean()) for layer in self.layers]
 
 
+# Energy per operation, 45 nm CMOS, 32-bit float (Horowitz, ISSCC 2014): the usual
+# SNN energy proxy. A multiply-accumulate (MAC) costs ~5x an accumulate (AC).
+ENERGY_PER_MAC = 4.6e-12  # joules
+ENERGY_PER_AC = 0.9e-12
+
+
+@torch.no_grad()
+def measure_activity(model: SynapticANN, loaders, device: torch.device) -> list[dict[str, object]]:
+    """Per task: synaptic operations and estimated energy per test image, plus each
+    hidden layer's firing rate for SNNs (spikes per neuron per time step).
+
+    Operations are counted over each task's own masked-in connections:
+    - ANN: every active connection does one MAC per image.
+    - SNN: a binary spike costs one AC per active outgoing connection, and silent
+      inputs cost nothing. The first layer receives the real-valued image (direct
+      encoding) and P > 1 synapses pass on real-valued filtered spikes, so those
+      cost a MAC per non-zero input per connection instead. Counted every time step.
+    Task heads are left out (under 0.1% of all operations).
+    """
+    spiking = hasattr(model, "lifs")
+    counts: dict[str, float] = {}
+
+    def count_ops(index: int, layer: MaskedLinear):
+        def hook(_module, args, _output):
+            # Inputs this step: filtered spikes for P > 1 SNN synapses, else the layer input.
+            signal = layer.psp if spiking and layer.synapses > 1 else args[0][:, None, :]
+            fan_out = layer.mask.sum(1)  # (P, in): active outgoing connections per input
+            if spiking:
+                ops = float(torch.einsum("bpi,pi->", (signal != 0).float(), fan_out))
+            else:
+                ops = float(args[0].shape[0] * layer.mask.sum())  # ponytail: dense, ANNs don't skip zeros
+            binary = spiking and index > 0 and layer.synapses == 1
+            counts["ac" if binary else "mac"] += ops
+        return hook
+
+    def count_spikes(index: int):
+        def hook(_module, _args, output):
+            counts[f"spikes{index}"] += float(output.sum())
+            counts[f"neurons{index}"] += output.numel()
+        return hook
+
+    handles = [layer.register_forward_hook(count_ops(i, layer)) for i, layer in enumerate(model.layers)]
+    if spiking:
+        handles += [lif.register_forward_hook(count_spikes(i)) for i, lif in enumerate(model.lifs)]
+    model.eval()
+    results = []
+    try:
+        for task_id, loader in enumerate(loaders):
+            model.set_task(task_id)
+            counts.clear()
+            counts.update({"mac": 0.0, "ac": 0.0})
+            counts.update({f"{k}{i}": 0.0 for i in range(len(model.layers)) for k in ("spikes", "neurons")})
+            images = 0
+            for inputs, _ in loader:
+                model(inputs.to(device))
+                images += inputs.shape[0]
+            mac, ac = counts["mac"] / images, counts["ac"] / images
+            result = {
+                "task": task_id + 1,
+                "mac_per_image": mac,
+                "ac_per_image": ac,
+                "energy_per_image_uj": (mac * ENERGY_PER_MAC + ac * ENERGY_PER_AC) * 1e6,
+            }
+            if spiking:
+                result["firing_rates"] = [
+                    counts[f"spikes{i}"] / counts[f"neurons{i}"] for i in range(len(model.layers))
+                ]
+            results.append(result)
+    finally:
+        for handle in handles:
+            handle.remove()
+    return results
+
+
 def train_task(
     model: SynapticANN,
     loader,
@@ -337,6 +411,8 @@ def run_tasks(
             "final_accuracy": task_results[-1]["average_accuracy"],
             "final_seen_accuracy": task_results[-1]["seen_accuracy"],
             "total_training_time_seconds": total_time,
+            # Measured once on the final model, each task with its own mask and head.
+            "activity": measure_activity(model, test_loaders, device),
         })
     return all_results
 

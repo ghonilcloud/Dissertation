@@ -49,7 +49,7 @@ def run_baseline_grid(
     download: bool = False,
     max_tasks: int | None = None,
     progress: bool = True,
-    output_path: str | Path = "results/baseline_experiments.json",
+    output_path: str | Path = "raw_results/baseline_experiments.json",
     scenario: str = "task", # or class for 10-way
 ) -> dict[str, Any]:
     """Run every ANN/SNN condition for all configured random seeds.
@@ -116,7 +116,7 @@ def main() -> None:
     parser.add_argument("--learning-rate", type=float, default=1e-3)
     parser.add_argument("--num-workers", type=int, default=0)
     parser.add_argument("--max-tasks", type=int, default=None)
-    parser.add_argument("--output", default="results/baseline_experiments.json")
+    parser.add_argument("--output", default="raw_results/baseline_experiments.json")
     parser.add_argument("--scenario", choices=("class", "task"), default="task")
     parser.add_argument("--download", action="store_true")
     parser.add_argument("--no-progress", action="store_true")
